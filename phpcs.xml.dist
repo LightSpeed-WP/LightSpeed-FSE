@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<ruleset name="LightSpeed FSE">
+    <description>PHPCS rules for the LightSpeed FSE theme.</description>
+
+    <!-- Only check PHP files -->
+    <arg name="extensions" value="php"/>
+
+    <!-- What to scan -->
+    <file>./</file>
+
+    <!-- Ignore built / vendor stuff -->
+    <exclude-pattern>*/vendor/*</exclude-pattern>
+    <exclude-pattern>*/node_modules/*</exclude-pattern>
+    <exclude-pattern>*/build/*</exclude-pattern>
+
+    <!-- Base standards -->
+    <rule ref="WordPress" />
+    <rule ref="WordPress-Extra" />
+    <rule ref="WordPress-Docs" />
+
+    <!-- Optional: PHP compatibility (set your minimum target) -->
+    <config name="testVersion" value="7.4-" />
+
+    <rule ref="PHPCompatibility" />
+
+    <!-- You can tweak individual sniffs here later, e.g.:
+    <rule ref="WordPress.Files.FileName">
+        <severity>0</severity>
+    </rule>
+    -->
+</ruleset>

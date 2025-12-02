@@ -1,0 +1,38 @@
+{
+    "name": "lightspeed-fse",
+    "version": "0.1.0",
+    "description": "LightSpeed FSE – a lightweight full site editing starter theme by LightSpeed WP.",
+    "private": true,
+    "theme": {
+        "name": "LightSpeed FSE",
+        "uri": "https://github.com/LightSpeed-WP/lightspeed-fse",
+        "author": "Matt Calvert",
+        "authorUri": "https://github.com/XanderCalvert",
+        "description": "A lightweight full site editing starter theme by LightSpeed WP.",
+        "requiresAtLeast": "6.0",
+        "testedUpTo": "6.8",
+        "requiresPhp": "7.4",
+        "textDomain": "lightspeed-fse",
+        "tags": [
+            "full-site-editing",
+            "block-theme",
+            "editor-style",
+            "modern",
+            "starter"
+        ]
+    },
+    "scripts": {
+        "dev": "webpack --mode development --watch",
+        "build": "webpack --mode production"
+    },
+    "devDependencies": {
+        "sass": "^1.70.0",
+        "sass-loader": "^14.0.0",
+        "typescript": "^5.0.0",
+        "ts-loader": "^9.0.0",
+        "webpack": "^5.0.0",
+        "webpack-cli": "^5.0.0",
+        "css-loader": "^6.0.0",
+        "mini-css-extract-plugin": "^2.0.0"
+    }
+}
